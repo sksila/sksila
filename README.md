@@ -1,35 +1,32 @@
 <p align="center">
   <img src="assets/banner.png" width="100%" alt="Salwa Ksila - Senior Odoo Developer">
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+</p>
 
-## Hi, I'm Salwa Ksila 👋
-Senior Odoo Developer | ERP Solutions Specialist
 
-Odoo Developer with 9+ years of experience in ERP development, customization, migration and business process automation.
+## 👩‍💻 About Me
 
-## About Me
-- Senior Odoo Developer since 2017.
-- Experience with Odoo versions 10, 12, 13, 14 and 15.
-- Backend development and custom modules.
-- ERP integration and migration.
-- Functional analysis and technical implementation.
-  
-## Tech Stack
+Senior Odoo Developer with 9+ years of experience in ERP development, customization, and integration.
 
-Python Odoo PostgreSQL XML JavaScript Git Linux
+- 🔹 Specialized in Python and Odoo ERP development.
+- 🔹 Experienced in ERP migrations and API integrations.
+- 🔹 Skilled in business process automation and CRM solutions.
+- 🔹 Experienced in production deployment and ERP maintenance.
+- 🔹 Interested in ERP architecture and digital transformation.
 
-## Areas of Expertise
-- Odoo Custom Modules
-- CRM & Sales
-- ERP Migration
-- API Integration
-- QWeb Reports
-- Security & Access Rights
-- Automated Workflows
-## Featured Projects
-- CRM Activity Control — Odoo 17
-- HR Management Extension — Odoo 17
-- Multi-Company Management — Odoo 17
+📍 Based in Tunisia | Open to opportunities in France.
+
+## 💼 Professional Portfolio
+
+Explore my professional experience, selected Odoo projects, ERP integrations, and technical contributions.
+
+➡️ [View my Professional Experience](https://github.com/sksila/professional-experience)
 
 ## 🤝 Let's Connect
 
