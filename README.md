@@ -14,11 +14,11 @@
 
 Senior Odoo Developer with 9+ years of experience in ERP development, customization, and integration.
 
-- 🔹 Specialized in Python and Odoo ERP development.
-- 🔹 Experienced in ERP migrations and API integrations.
-- 🔹 Skilled in business process automation and CRM solutions.
-- 🔹 Experienced in production deployment and ERP maintenance.
-- 🔹 Interested in ERP architecture and digital transformation.
+-  Specialized in Python and Odoo ERP development.
+-  Experienced in ERP migrations and API integrations.
+-  Skilled in business process automation and CRM solutions.
+-  Experienced in production deployment and ERP maintenance.
+-  Interested in ERP architecture and digital transformation.
 
 📍 Based in Tunisia | Open to opportunities in France.
 
@@ -27,6 +27,29 @@ Senior Odoo Developer with 9+ years of experience in ERP development, customizat
 Explore my professional experience, selected Odoo projects, ERP integrations, and technical contributions.
 
 ➡️ [View my Professional Experience](https://github.com/sksila/professional-experience)
+
+## 🛠️ Technical Skills
+
+**Backend Development**
+- Python
+- Odoo Framework
+- Flask & FastAPI
+
+**ERP & Business Solutions**
+- Odoo Customization & Development
+- ERP Migration
+- Business Process Automation
+- API Integration (REST, XML-RPC, JSON-RPC)
+
+**Databases**
+- PostgreSQL
+- SQL
+
+**Tools & DevOps**
+- Git & GitHub
+- GitLab CI/CD
+- Docker
+- Linux
 
 ## 🤝 Let's Connect
 
