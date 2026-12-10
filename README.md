@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Salwa Ksila - Senior Odoo Developer">
+</p>
 ## Hi, I'm Salwa Ksila 👋
 Senior Odoo Developer | ERP Solutions Specialist
 
